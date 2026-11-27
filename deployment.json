@@ -1,0 +1,32 @@
+{
+  "repo": "tech-stock-lab",
+  "title": "Tech Stock Lab",
+  "summary": "Cached technology-stock analysis with explicit adjusted-price conventions, drawdown, correlation, and historical tail risk.",
+  "image": "docs/assets/evaluation.png",
+  "image_kind": "Generated result figure",
+  "architecture": "docs/ARCHITECTURE.md",
+  "portfolio": "docs/PORTFOLIO.md",
+  "ownership": "Independent educational study",
+  "evidence": "Four fixed snapshot series with source hashes and no missing-data fill.",
+  "limitation": "Historical snapshot estimates, not stock recommendations or predictive trading results.",
+  "output": "site",
+  "deployment_doc": "docs/DEPLOYMENT.md",
+  "decisions_doc": "docs/DECISIONS.md",
+  "decisions": [
+    [
+      "Cached fixed-stock snapshots",
+      "Keep the study reproducible without keys or repeated data-provider calls.",
+      "The upstream snapshot is not an authenticated live exchange feed."
+    ],
+    [
+      "Adjusted-close returns without extra dividend cash",
+      "Use one stated provider adjustment convention consistently.",
+      "History can be revised and does not define a tax/reinvestment model."
+    ],
+    [
+      "Historical risk with hand references",
+      "Make quantile and fractional-tail definitions explicit.",
+      "A short selected sample is not a forecast or worst-case loss bound."
+    ]
+  ]
+}
