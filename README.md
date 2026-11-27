@@ -1,5 +1,9 @@
 # Tech Stock Lab
 
+<!-- project-navigation:start -->
+[Architecture](docs/ARCHITECTURE.md) · [Design choices](docs/DECISIONS.md) · [Portfolio](docs/PORTFOLIO.md)
+<!-- project-navigation:end -->
+
 A reproducible historical snapshot-analysis tool explaining adjusted returns, volatility, drawdown, correlations and empirical tail risk for four technology stocks.
 
 ## Run locally
