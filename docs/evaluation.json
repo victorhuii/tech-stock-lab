@@ -1,0 +1,287 @@
+{
+  "summary": "251 aligned observed dates, 2025-07-01 to 2026-06-30; adjusted-close analysis of four fixed tech stocks. Cached, not live.",
+  "table": [
+    [
+      "Ticker",
+      "Adjusted return",
+      "Annual vol.",
+      "Max drawdown"
+    ],
+    [
+      "AAPL",
+      "39.79%",
+      "23.75%",
+      "13.80%"
+    ],
+    [
+      "MSFT",
+      "-23.59%",
+      "26.99%",
+      "34.50%"
+    ],
+    [
+      "AMZN",
+      "8.11%",
+      "31.10%",
+      "21.74%"
+    ],
+    [
+      "GOOGL",
+      "103.82%",
+      "29.93%",
+      "20.37%"
+    ]
+  ],
+  "figure": "/docs/assets/evaluation.png",
+  "window": {
+    "start": "2025-07-01",
+    "end": "2026-06-30"
+  },
+  "statistics": {
+    "AAPL": {
+      "price_observations": 251,
+      "return_observations": 250,
+      "total_adjusted_return": 0.3978824658022375,
+      "annualized_geometric_return": 0.4016333507845878,
+      "annualized_volatility": 0.2375002874364449,
+      "maximum_drawdown": 0.13798524071888174,
+      "confidence": 0.95,
+      "historical_VaR": 0.019734587754066668,
+      "historical_ES": 0.032530595208576145,
+      "effective_tail_observations": 12.50000000000001,
+      "convention": "signed loss=-return; inverse empirical CDF VaR; ES integrates fractional worst-tail mass"
+    },
+    "MSFT": {
+      "price_observations": 251,
+      "return_observations": 250,
+      "total_adjusted_return": -0.23585098695420348,
+      "annualized_geometric_return": -0.23749362151174674,
+      "annualized_volatility": 0.26992678610411086,
+      "maximum_drawdown": 0.34498391627511604,
+      "confidence": 0.95,
+      "historical_VaR": 0.0273566227614912,
+      "historical_ES": 0.04077693324812067,
+      "effective_tail_observations": 12.50000000000001,
+      "convention": "signed loss=-return; inverse empirical CDF VaR; ES integrates fractional worst-tail mass"
+    },
+    "AMZN": {
+      "price_observations": 251,
+      "return_observations": 250,
+      "total_adjusted_return": 0.08110309842832275,
+      "annualized_geometric_return": 0.0817777607051475,
+      "annualized_volatility": 0.31095926578447264,
+      "maximum_drawdown": 0.21736223115695752,
+      "confidence": 0.95,
+      "historical_VaR": 0.030989924587961792,
+      "historical_ES": 0.04382731372337341,
+      "effective_tail_observations": 12.50000000000001,
+      "convention": "signed loss=-return; inverse empirical CDF VaR; ES integrates fractional worst-tail mass"
+    },
+    "GOOGL": {
+      "price_observations": 251,
+      "return_observations": 250,
+      "total_adjusted_return": 1.0381567633089661,
+      "annualized_geometric_return": 1.049799982401116,
+      "annualized_volatility": 0.2993227456933707,
+      "maximum_drawdown": 0.20366452919356515,
+      "confidence": 0.95,
+      "historical_VaR": 0.023918682158958204,
+      "historical_ES": 0.031075265225493042,
+      "effective_tail_observations": 12.50000000000001,
+      "convention": "signed loss=-return; inverse empirical CDF VaR; ES integrates fractional worst-tail mass"
+    }
+  },
+  "return_correlation": {
+    "AAPL": {
+      "AAPL": 1.0,
+      "MSFT": 0.1741081665640282,
+      "AMZN": 0.3151215766908249,
+      "GOOGL": 0.294602636085635
+    },
+    "MSFT": {
+      "AAPL": 0.1741081665640282,
+      "MSFT": 1.0,
+      "AMZN": 0.33104575584670753,
+      "GOOGL": 0.10539112861388787
+    },
+    "AMZN": {
+      "AAPL": 0.3151215766908249,
+      "MSFT": 0.33104575584670753,
+      "AMZN": 1.0,
+      "GOOGL": 0.4244453272808089
+    },
+    "GOOGL": {
+      "AAPL": 0.294602636085635,
+      "MSFT": 0.10539112861388787,
+      "AMZN": 0.4244453272808089,
+      "GOOGL": 1.0
+    }
+  },
+  "month_end_normalized_growth": [
+    {
+      "date": "2025-07-31",
+      "values": {
+        "AAPL": 0.9987970549333609,
+        "MSFT": 1.0842393096606362,
+        "AMZN": 1.0619159642601326,
+        "GOOGL": 1.0913330169717022
+      }
+    },
+    {
+      "date": "2025-08-29",
+      "values": {
+        "AAPL": 1.1182920553656959,
+        "MSFT": 1.0314459605368358,
+        "AMZN": 1.0387371542504613,
+        "GOOGL": 1.2108167656116242
+      }
+    },
+    {
+      "date": "2025-09-30",
+      "values": {
+        "AAPL": 1.2266335531815753,
+        "MSFT": 1.0543674570089874,
+        "AMZN": 0.995962989374288,
+        "GOOGL": 1.383743409773277
+      }
+    },
+    {
+      "date": "2025-10-31",
+      "values": {
+        "AAPL": 1.3024580135756834,
+        "MSFT": 1.0540823808758426,
+        "AMZN": 1.1077746247992897,
+        "GOOGL": 1.6005544827900695
+      }
+    },
+    {
+      "date": "2025-11-28",
+      "values": {
+        "AAPL": 1.344611142976202,
+        "MSFT": 1.0034371054219668,
+        "AMZN": 1.0578789536344204,
+        "GOOGL": 1.822488403820393
+      }
+    },
+    {
+      "date": "2025-12-31",
+      "values": {
+        "AAPL": 1.3109053873643073,
+        "MSFT": 0.9863259731802124,
+        "AMZN": 1.0469926530656315,
+        "GOOGL": 1.7827847000135497
+      }
+    },
+    {
+      "date": "2026-01-30",
+      "values": {
+        "AAPL": 1.2512094135040184,
+        "MSFT": 0.8775613012150058,
+        "AMZN": 1.0854576601838848,
+        "GOOGL": 1.9251796329827973
+      }
+    },
+    {
+      "date": "2026-02-27",
+      "values": {
+        "AAPL": 1.2750645682736377,
+        "MSFT": 0.8028075873012837,
+        "AMZN": 0.9525537222384143,
+        "GOOGL": 1.7757219976661875
+      }
+    },
+    {
+      "date": "2026-03-31",
+      "values": {
+        "AAPL": 1.224917187415804,
+        "MSFT": 0.7566718286702443,
+        "AMZN": 0.9447065133349674,
+        "GOOGL": 1.6390365422050812
+      }
+    },
+    {
+      "date": "2026-04-30",
+      "values": {
+        "AAPL": 1.3096706713972626,
+        "MSFT": 0.8335511727600753,
+        "AMZN": 1.202304225194969,
+        "GOOGL": 2.193285759575545
+      }
+    },
+    {
+      "date": "2026-05-29",
+      "values": {
+        "AAPL": 1.5075449991312757,
+        "MSFT": 0.9223378218445464,
+        "AMZN": 1.2276150159048957,
+        "GOOGL": 2.1678646259978076
+      }
+    },
+    {
+      "date": "2026-06-30",
+      "values": {
+        "AAPL": 1.3978824658022375,
+        "MSFT": 0.7641490130457965,
+        "AMZN": 1.0811030984283228,
+        "GOOGL": 2.038156763308966
+      }
+    }
+  ],
+  "alignment": {
+    "original_rows": {
+      "AAPL": 251,
+      "MSFT": 251,
+      "AMZN": 251,
+      "GOOGL": 251
+    },
+    "aligned_rows": 251,
+    "removed_dates": {
+      "AAPL": 0,
+      "MSFT": 0,
+      "AMZN": 0,
+      "GOOGL": 0
+    },
+    "fill_policy": "none; exact common-date intersection"
+  },
+  "source": {
+    "AAPL": {
+      "url": "https://raw.githubusercontent.com/sajal2692/data-science-portfolio/main/data/stocks/AAPL.csv",
+      "retrieved_utc": "2026-11-27T22:12:25.860329+00:00",
+      "sha256": "9d9b6ded47f0d0bffe78cae2668c3c3d2b3a0683c0993a5de6c4fa85feb7615b",
+      "upstream": "vendored yfinance/Yahoo snapshot; original acquisition timestamp unknown"
+    },
+    "MSFT": {
+      "url": "https://raw.githubusercontent.com/sajal2692/data-science-portfolio/main/data/stocks/MSFT.csv",
+      "retrieved_utc": "2026-11-27T22:12:25.884886+00:00",
+      "sha256": "b77715be3712122c11ed1125d55134997c6cb3a5ed05c1040d4d99709bb21c0e",
+      "upstream": "vendored yfinance/Yahoo snapshot; original acquisition timestamp unknown"
+    },
+    "AMZN": {
+      "url": "https://raw.githubusercontent.com/sajal2692/data-science-portfolio/main/data/stocks/AMZN.csv",
+      "retrieved_utc": "2026-11-27T22:12:25.922436+00:00",
+      "sha256": "c8edb43cfbd63520d2ef29f01a5a59ee5d9d5ed21d1a7d7d2384467417e607a1",
+      "upstream": "vendored yfinance/Yahoo snapshot; original acquisition timestamp unknown"
+    },
+    "GOOGL": {
+      "url": "https://raw.githubusercontent.com/sajal2692/data-science-portfolio/main/data/stocks/GOOGL.csv",
+      "retrieved_utc": "2026-11-27T22:12:25.953918+00:00",
+      "sha256": "a4431d90e0160cfc444798f43ee910163e48a3788f15a055dde3d203eae498e8",
+      "upstream": "vendored yfinance/Yahoo snapshot; original acquisition timestamp unknown"
+    }
+  },
+  "environment": {
+    "python": "3.14.2",
+    "numpy": "2.4.2",
+    "pandas": "3.0.0"
+  },
+  "price_convention": "Adj Close supplied by the upstream snapshot. Provider-adjusted for applicable splits/distributions; no additional dividend cash is added.",
+  "limitations": [
+    "Source is an upstream-vendored Yahoo/yfinance snapshot, not an independently authenticated current exchange feed.",
+    "Original vendor acquisition time is unknown; recorded retrieval times describe this local download only.",
+    "A short, selected four-stock historical sample has selection/survivorship and estimation limitations.",
+    "252-observation annualization is a convention, not a future-return prediction.",
+    "Historical VaR/ES depend on a small observed tail and are not worst possible losses.",
+    "Adjustment conventions/provider history can be revised; no point-in-time claim or explicit tax/reinvestment/funding model.",
+    "Raw daily snapshots are not redistributed. Public chart data uses month-end normalized values and summary estimates."
+  ]
+}
