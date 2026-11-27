@@ -23,9 +23,10 @@ Independent implementation inspired by Sajal Sharma’s portfolio. Schema/date/O
 - AMZN: adjusted-price sample return 8.11%, annualized volatility 31.10%, maximum drawdown 21.74%, historical one-observation 95% VaR 3.10%, ES 4.38%.
 - GOOGL: adjusted-price sample return 103.82%, annualized volatility 29.93%, maximum drawdown 20.37%, historical one-observation 95% VaR 2.39%, ES 3.11%.
 
-## Resume wording
+## Resume bullets
 
-Built Tech Stock Lab, a reproducible local project demonstrating a reproducible historical snapshot-analysis tool explaining adjusted returns, volatility, drawdown, correlations and empirical tail risk for four technology stocks. Use the numerical results above only with their dataset/evaluation limits; do not imply professional or live deployment outcomes.
+- Built a provenance-tracked four-stock historical analysis pipeline with schema/OHLC validation, aligned sessions, cached snapshots and explicit adjustment conventions.
+- Implemented volatility, drawdown, return correlation and fractional-tail historical expected shortfall, checked against hand-calculated references; published reproducible summary figures without predictive claims.
 
 ## Limits and attribution
 
