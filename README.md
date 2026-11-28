@@ -1,10 +1,14 @@
 # Tech Stock Lab
 
 <!-- project-navigation:start -->
-[Architecture](docs/ARCHITECTURE.md) · [Design choices](docs/DECISIONS.md) · [Portfolio](docs/PORTFOLIO.md) · [Demo and deployment](docs/DEPLOYMENT.md) · [Recorded demo](https://tech-stock-lab.pages.dev)
+[Architecture](docs/ARCHITECTURE.md) · [Design choices](docs/DECISIONS.md) · [Portfolio](docs/PORTFOLIO.md) · [Demo and deployment](docs/DEPLOYMENT.md) · [Open app](https://tech-stock-lab.pages.dev)
 <!-- project-navigation:end -->
 
 A reproducible historical snapshot-analysis tool explaining adjusted returns, volatility, drawdown, correlations and empirical tail risk for four technology stocks.
+
+## Use online
+
+[Open the working stock-analysis app](https://tech-stock-lab.pages.dev). Select a ticker and date range to calculate new statistics in the browser. It loads the same four fixed snapshots directly from their listed public source, verifies the recorded hashes, and caches them locally when browser storage is available. No Python installation, backend or paid API is required. These are historical snapshots, not live prices.
 
 ## Run locally
 

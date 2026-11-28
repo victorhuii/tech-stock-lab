@@ -1,0 +1,26 @@
+{
+  "AAPL": {
+    "url": "https://raw.githubusercontent.com/sajal2692/data-science-portfolio/main/data/stocks/AAPL.csv",
+    "retrieved_utc": "2026-11-27T22:12:25.860329+00:00",
+    "sha256": "9d9b6ded47f0d0bffe78cae2668c3c3d2b3a0683c0993a5de6c4fa85feb7615b",
+    "upstream": "vendored yfinance/Yahoo snapshot; original acquisition timestamp unknown"
+  },
+  "MSFT": {
+    "url": "https://raw.githubusercontent.com/sajal2692/data-science-portfolio/main/data/stocks/MSFT.csv",
+    "retrieved_utc": "2026-11-27T22:12:25.884886+00:00",
+    "sha256": "b77715be3712122c11ed1125d55134997c6cb3a5ed05c1040d4d99709bb21c0e",
+    "upstream": "vendored yfinance/Yahoo snapshot; original acquisition timestamp unknown"
+  },
+  "AMZN": {
+    "url": "https://raw.githubusercontent.com/sajal2692/data-science-portfolio/main/data/stocks/AMZN.csv",
+    "retrieved_utc": "2026-11-27T22:12:25.922436+00:00",
+    "sha256": "c8edb43cfbd63520d2ef29f01a5a59ee5d9d5ed21d1a7d7d2384467417e607a1",
+    "upstream": "vendored yfinance/Yahoo snapshot; original acquisition timestamp unknown"
+  },
+  "GOOGL": {
+    "url": "https://raw.githubusercontent.com/sajal2692/data-science-portfolio/main/data/stocks/GOOGL.csv",
+    "retrieved_utc": "2026-11-27T22:12:25.953918+00:00",
+    "sha256": "a4431d90e0160cfc444798f43ee910163e48a3788f15a055dde3d203eae498e8",
+    "upstream": "vendored yfinance/Yahoo snapshot; original acquisition timestamp unknown"
+  }
+}

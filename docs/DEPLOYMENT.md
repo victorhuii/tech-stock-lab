@@ -1,56 +1,28 @@
 # Deployment
 
-## Current public demo
+[Open the working application](https://tech-stock-lab.pages.dev). The app calculates new statistics for selected tickers/date ranges in the browser; it is no longer a recorded-only report.
 
-**Mode:** Recorded historical stock analysis.
+## Cloudflare Pages
 
-Published to Cloudflare Pages. HTML, required assets, security headers and missing-API 404 behavior were verified.
+- Root: repository root.
+- Build: `python3 scripts/build_demo.py`.
+- Output: `site`.
+- Backend, database, keys and scheduled refresh: none.
 
-[Open recorded demo](https://tech-stock-lab.pages.dev)
-
-The Pages package is a **recorded-results demo**, not the full interactive application. It displays existing evidence and engineering choices. It has no API, uploads, new inference, live scans, trading or saved user state. The original local application remains available through the README.
-
-## Cloudflare Pages settings
-
-| Setting | Value |
-| --- | --- |
-| Repository | `victorhuii/tech-stock-lab` |
-| Production branch | `main` |
-| Framework | None / custom |
-| Root directory | Repository root |
-| Build command | `python3 scripts/build_demo.py` |
-| Output directory | `site` |
-
-Connect this repository in Workers & Pages, select Pages and import the Git repository. The committed `wrangler.jsonc` records the output directory; no credentials or account IDs are committed. Cloudflare supplies the deployed URL after a successful build. Do not add a guessed `pages.dev` URL to the profile.
-
-For a direct upload after local checks:
+The browser requests the four fixed CSV snapshots directly from the source URLs in `browser/source.json`, verifies their SHA-256 identities, and validates/aligns dates without filling missing observations. The source supports browser CORS. Raw daily data is not copied into the deployed bundle. Optional browser caching stores only verified public snapshots. Source availability remains a first-load dependency; source failure or revision shows an error, not fabricated prices.
 
 ```sh
+npm ci --ignore-scripts
+npm test
 python3 scripts/build_demo.py
 python3 scripts/check_demo.py
-npx wrangler pages project create --force tech-stock-lab --production-branch main
-npx wrangler pages deploy --force site --project-name tech-stock-lab
+npx wrangler pages deploy --force site --project-name tech-stock-lab --branch main
 ```
 
-The `--force` option here selects the existing Pages command path when recent Wrangler versions default to Workers migration; it does not bypass application checks or overwrite a project. Run the project-create command only for a new Pages project. Use the actual returned deployment URL. Git-connected Pages builds automatically from subsequent pushes; direct uploads must be repeated after changes. The `demo package` workflow validates and uploads a download-only artifact; it does not deploy or store a Cloudflare token.
+Direct-upload deployments require publishing again after changes. CI runs self-contained synthetic numerical/form checks and packages the app; it does not download source prices on every push or store Cloudflare credentials. Run `node browser_tests/live-snapshot.mjs` explicitly when source identities or parsing change. The `--force` flag selects the existing Pages command path.
 
-## Full application hosting
+## Reproducibility
 
-**Backend:** Python/pandas for the current date-filter API; optional browser port later.
+The same frozen source identities and historical window are retained. Twelve real date-range comparisons and twelve synthetic comparisons match Python statistics within 0.000000000001. Tests also cover alignment, malformed prices/dates, signed/fractional tails, changed selections and refused hash mismatches. Synthetic fixtures stay outside the public bundle.
 
-**Storage/jobs:** Cached price files; a scheduler only if automatic refresh is added.
-
-**Remaining public-service work:** The current API is loopback-only. It cannot run on static Pages. An interactive public service needs a production HTTP adapter and bounded queries; live refresh additionally needs source permissions and visible timestamps.
-
-Static Pages does not execute the existing Python HTTP server or native C++ binaries. Reusing the local server with a public bind address is not sufficient production hardening. Use a supervised/containerized service for those runtimes, keep any secrets server-side, and enforce application-specific input/work limits. A Workers port would be a separate implementation and validation effort, not an automatic setting.
-
-## Release checks
-
-- Build/check the exact output directory; deploy only that directory.
-- Preserve ownership, source credits and historical/synthetic labels.
-- Verify returned HTTPS URL, expected assets, security headers and actual user paths after publishing.
-- For API-backed demos, test health, a real data request, exact-origin CORS and visible network errors.
-- Keep model artifacts, databases, raw datasets, credentials and private uploads outside the public static bundle.
-- Browser visual/audio/device QA was unavailable in this session. Automated checks do not establish that testing.
-
-References: [Cloudflare static HTML](https://developers.cloudflare.com/pages/framework-guides/deploy-anything/), [build settings](https://developers.cloudflare.com/pages/configuration/build-configuration/), [headers](https://developers.cloudflare.com/pages/configuration/headers/), [asset limits](https://developers.cloudflare.com/pages/platform/limits/).
+The upstream snapshot is not an authenticated exchange feed. These descriptive historical estimates are not forecasts or trading recommendations. The code license does not confer provider data redistribution rights. Actual browser/device visual QA is separate from the numerical, DOM and HTTP checks.
